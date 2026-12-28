@@ -19,6 +19,8 @@ Full Stack Web Developer olarak çeşitli teknolojiler üzerinde çalışıyorum
 
 ### Öne Çıkan Projelerim:
 #### 1. API Veterinary Management System
+https://github.com/akarsu35/-dev-takip-mobile
+[![GitHub stars](https://img.shields.io/github/stars/akarsu35/-dev-takip-mobile?style=social)]
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/APIVeterinaryManagementSystem?style=social)](https://github.com/akarsu35/APIVeterinaryManagementSystem/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/akarsu35/APIVeterinaryManagementSystem?style=social)](https://github.com/akarsu35/APIVeterinaryManagementSystem/network)
 [![GitHub issues](https://img.shields.io/github/issues/akarsu35/APIVeterinaryManagementSystem)](https://github.com/akarsu35/APIVeterinaryManagementSystem/issues)
