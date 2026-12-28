@@ -20,6 +20,17 @@ Full Stack Web Developer olarak çeşitli teknolojiler üzerinde çalışıyorum
 ### Öne Çıkan Projelerim:
 #### 1. API Veterinary Management System
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/-dev-takip-mobile?style=social)]
+[![GitHub stars](https://img.shields.io/github/stars/akarsu35/-dev-takip-mobile?style=social)](https://github.com/akarsu35/-dev-takip-mobile/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/akarsu35/-dev-takip-mobile?style=social)](https://github.com/akarsu35/-dev-takip-mobile/network)
+[![GitHub issues](https://img.shields.io/github/issues/akarsu35/-dev-takip-mobile)](https://github.com/akarsu35/-dev-takip-mobile/issues)
+[![GitHub license](https://img.shields.io/github/license/akarsu35/-dev-takip-mobile)](https://github.com/akarsu35/-dev-takip-mobile/blob/main/LICENSE)
+
+Bu proje, öğrenci ödev-etüt takip,ders programı ve veli bilgilendirme yönetimini amaçlamaktadır.
+
+- **Kullandığım Teknolojiler:** Typscript, Tailwind
+- **[Projeye Git](https://github.com/akarsu35/-dev-takip-mobile)**
+#### 2. API Veterinary Management System
+[![GitHub stars](https://img.shields.io/github/stars/akarsu35/APIVeterinaryManagementSystem?style=social)]
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/APIVeterinaryManagementSystem?style=social)](https://github.com/akarsu35/APIVeterinaryManagementSystem/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/akarsu35/APIVeterinaryManagementSystem?style=social)](https://github.com/akarsu35/APIVeterinaryManagementSystem/network)
 [![GitHub issues](https://img.shields.io/github/issues/akarsu35/APIVeterinaryManagementSystem)](https://github.com/akarsu35/APIVeterinaryManagementSystem/issues)
@@ -30,7 +41,7 @@ Bu proje, veterinerlik yönetim sistemleri için API geliştirilmesini amaçlama
 - **Kullandığım Teknolojiler:** Java, Spring Boot, PostgreSQL, Maven, Docker
 - **[Projeye Git](https://github.com/akarsu35/APIVeterinaryManagementSystem)**
 
-#### 2. Hotel Management System
+#### 3. Hotel Management System
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/week8_hotel_revize?style=social)](https://github.com/akarsu35/week8_hotel_revize/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/akarsu35/week8_hotel_revize?style=social)](https://github.com/akarsu35/week8_hotel_revize/network)
 [![GitHub issues](https://img.shields.io/github/issues/akarsu35/week8_hotel_revize)](https://github.com/akarsu35/week8_hotel_revize/issues)
@@ -41,7 +52,7 @@ Bu proje, otel yönetim sistemleri için geliştirilmiştir.
 - **Kullandığım Teknolojiler:** Java, Spring Boot, PostgreSQL, Maven
 - **[Projeye Git](https://github.com/akarsu35/week8_hotel_revize)**
 
-#### 3. To-Do Application
+#### 4. To-Do Application
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/todo?style=social)](https://github.com/akarsu35/todo/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/akarsu35/todo?style=social)](https://github.com/akarsu35/todo/network)
 [![GitHub issues](https://img.shields.io/github/issues/akarsu35/todo)](https://github.com/akarsu35/todo/issues)
@@ -52,7 +63,7 @@ Bu proje, yapılacaklar listesi uygulaması geliştirilmesini amaçlamaktadır.
 - **Kullandığım Teknolojiler:** JavaScript, React
 - **[Projeye Git](https://github.com/akarsu35/todo)**
 
-#### 4. Question App
+#### 5. Question App
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/questionApp?style=social)](https://github.com/akarsu35/questionApp/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/akarsu35/questionApp?style=social)](https://github.com/akarsu35/questionApp/network)
 [![GitHub issues](https://img.shields.io/github/issues/akarsu35/questionApp)](https://github.com/akarsu35/questionApp/issues)
