@@ -18,7 +18,7 @@ Full Stack Web Developer olarak çeşitli teknolojiler üzerinde çalışıyorum
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 
 ### Öne Çıkan Projelerim:
-#### 1. API Veterinary Management System
+#### 1. Öğrenci Ödev Takip & Veli Bilgilendirme Mobile
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/-dev-takip-mobile?style=social)]
 [![GitHub stars](https://img.shields.io/github/stars/akarsu35/-dev-takip-mobile?style=social)](https://github.com/akarsu35/-dev-takip-mobile/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/akarsu35/-dev-takip-mobile?style=social)](https://github.com/akarsu35/-dev-takip-mobile/network)
